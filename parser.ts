@@ -195,8 +195,8 @@ function fixTableSpezialties(dataStr: string) {
   const lineBreaks = /".*(\n).*"/dgm;
   var match: RegExpExecArray | null;
   while ((match = lineBreaks.exec(result)) !== null) {
-    if (match.indices) {
-      const m = match.indices[1];
+    const m = match.indices?.[1];
+    if (m) {
       result = result.slice(0, m[0]) + " " + result.slice(m[1]);
     }
   }
