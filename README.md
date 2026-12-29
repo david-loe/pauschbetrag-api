@@ -29,41 +29,41 @@ or
 
 ```ts
 Array<{
-  catering24: number
-  catering8: number
-  overnight: number
-  countryCode: string //ISO 3166-1 alpha-2 code
-  lumpSumsFrom?: string //optional: ISO 3166-1 alpha-2 code
-  validFrom: string //YYYY-MM-DD
-  validUntil: string | null //YYYY-MM-DD - null if latest
+  catering24: number;
+  catering8: number;
+  overnight: number;
+  countryCode: string; //ISO 3166-1 alpha-2 code
+  lumpSumsFrom?: string; //optional: ISO 3166-1 alpha-2 code
+  validFrom: string; //YYYY-MM-DD
+  validUntil: string | null; //YYYY-MM-DD - null if latest
   specials: Array<{
-    catering24: number
-    catering8: number
-    overnight: number
-    city: string
-  }>
-}>
+    catering24: number;
+    catering8: number;
+    overnight: number;
+    city: string;
+  }>;
+}>;
 ```
 
 #### /ALL.json
 
 ```ts
 Array<{
-  validFrom: string //YYYY-MM-DD
-  validUntil: string | null //YYYY-MM-DD - null if latest
+  validFrom: string; //YYYY-MM-DD
+  validUntil: string | null; //YYYY-MM-DD - null if latest
   data: Array<{
-    catering24: number
-    catering8: number
-    overnight: number
-    countryCode: string //ISO 3166-1 alpha-2 code
+    catering24: number;
+    catering8: number;
+    overnight: number;
+    countryCode: string; //ISO 3166-1 alpha-2 code
     specials: Array<{
-      catering24: number
-      catering8: number
-      overnight: number
-      city: string
-    }>
-  }>
-}>
+      catering24: number;
+      catering8: number;
+      overnight: number;
+      city: string;
+    }>;
+  }>;
+}>;
 ```
 
 ## Source
@@ -76,5 +76,6 @@ Array<{
   - [2024](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Lohnsteuer/2023-11-21-steuerliche-behandlung-reisekosten-reisekostenverguetungen-2024.pdf)
   - [2025](https://www.finanzamt.bayern.de/Informationen/Steuerinfos/Weitere_Themen/Auslandssachverhalte/Auslandsreisekosten-2025.pdf)
   - [2026](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Lohnsteuer/2025-12-05-steuerliche-behandlung-reisekosten-2026.pdf)
+  - [2027](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Lohnsteuer/2026-12-22-steuerliche-behandlung-reisekosten-2027.pdf)
 
 [Workflow](./workflow)
