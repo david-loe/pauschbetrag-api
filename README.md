@@ -78,4 +78,4 @@ Array<{
   - [2026](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Lohnsteuer/2025-12-05-steuerliche-behandlung-reisekosten-2026.pdf)
   - [2027](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Lohnsteuer/2026-12-22-steuerliche-behandlung-reisekosten-2027.pdf)
 
-[Workflow](./workflow)
+[Workflow](./WORKFLOW.md)
